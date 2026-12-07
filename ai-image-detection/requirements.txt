@@ -1,0 +1,15 @@
+torch>=2.1
+torchvision>=0.16
+transformers>=4.40      # CLIP linear probe
+diffusers>=0.27         # generating Stable Diffusion samples
+accelerate
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+pillow
+pyyaml
+tqdm
+pytest

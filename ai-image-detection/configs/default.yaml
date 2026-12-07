@@ -1,0 +1,25 @@
+# Default experiment configuration
+manifest: data/manifest.csv
+results_dir: results
+img_size: 224
+batch_size: 64
+num_workers: 4
+epochs: 5
+lr: 1.0e-4            # backbone fine-tuning (resnet50 / vit_b16 / resnet50_freq)
+lr_linear: 1.0e-3     # linear probe head (clip_linear)
+weight_decay: 1.0e-4
+pretrained: true
+clip_name: openai/clip-vit-large-patch14
+seeds: [0, 1, 2]
+train_augment:        # applied to training images only (generalization experiments)
+  blur_p: 0.0
+  blur_sigma: [0.1, 3.0]
+  jpeg_p: 0.0
+  jpeg_quality: [60, 100]
+  resize_p: 0.0
+  resize_scale: [0.5, 1.5]
+force_jpeg_quality: null   # e.g. 95 -> re-encode ALL images (real+fake) as JPEG to remove format bias
+robustness:
+  jpeg: [95, 75, 50]
+  resize: [0.75, 0.5]
+  blur: [1.0, 2.0]

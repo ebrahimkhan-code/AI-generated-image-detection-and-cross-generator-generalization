@@ -17,7 +17,7 @@ import torch
 
 MODELS = {
     "sd15": ("runwayml/stable-diffusion-v1-5", dict(num_inference_steps=30, guidance_scale=7.5)),
-    "sd21": ("stabilityai/stable-diffusion-2-1", dict(num_inference_steps=30, guidance_scale=7.5)),
+    "sd21": ("sd2-community/stable-diffusion-2-1", dict(num_inference_steps=30, guidance_scale=7.5)),
     "sdxl_turbo": ("stabilityai/sdxl-turbo", dict(num_inference_steps=4, guidance_scale=0.0)),
 }
 
@@ -32,7 +32,10 @@ def main():
     from diffusers import AutoPipelineForText2Image
     repo, kw = MODELS[a.gen]
     dev = "cuda" if torch.cuda.is_available() else "cpu"
-    pipe = AutoPipelineForText2Image.from_pretrained(repo, torch_dtype=torch.float16 if dev == "cuda" else torch.float32).to(dev)
+    weights = {"torch_dtype": torch.float16 if dev == "cuda" else torch.float32}
+    if dev == "cuda" and a.gen in {"sd21", "sdxl_turbo"}:
+        weights.update(variant="fp16", use_safetensors=True)
+    pipe = AutoPipelineForText2Image.from_pretrained(repo, **weights).to(dev)
     pipe.set_progress_bar_config(disable=True)
     caps = json.load(open(Path(a.data) / "captions.json"))
     items = list(caps.items())[: a.n]

@@ -1,0 +1,9 @@
+path,label,generator,split,score,tag,err
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r22.jpg,0,real,test,0.51681453,train-grid,0.51681453
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r22.jpg,0,real,test,0.51663834,train-hfnoise,0.51663834
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r22.jpg,0,real,test,0.5165842,train-checker,0.5165842
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r22.jpg,0,real,test,0.5164446,train-smooth,0.5164446
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r17.jpg,0,real,test,0.5152988,train-grid,0.5152988
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r17.jpg,0,real,test,0.5151569,train-hfnoise,0.5151569
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r17.jpg,0,real,test,0.5151033,train-checker,0.5151033
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r17.jpg,0,real,test,0.51499856,train-smooth,0.51499856

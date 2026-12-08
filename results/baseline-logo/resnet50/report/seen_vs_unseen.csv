@@ -1,0 +1,3 @@
+setting,acc,f1,auc
+unseen (cross-generator),0.851 ± 0.066,0.831 ± 0.083,0.950 ± 0.028
+seen (in-distribution),0.958 ± 0.017,0.959 ± 0.016,0.986 ± 0.007

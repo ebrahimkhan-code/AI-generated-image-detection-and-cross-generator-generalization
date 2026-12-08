@@ -1,0 +1,26 @@
+path,label,generator,split,score
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r1.jpg,0,real,test,0.5137302
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r17.jpg,0,real,test,0.5151033
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r22.jpg,0,real,test,0.5165842
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r4.jpg,0,real,test,0.51480854
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\real\r7.jpg,0,real,test,0.5144935
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\checker\checker13.png,1,checker,test,0.5156414
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\checker\checker23.png,1,checker,test,0.5175003
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\checker\checker24.png,1,checker,test,0.5165836
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\checker\checker6.png,1,checker,test,0.5147772
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\checker\checker7.png,1,checker,test,0.5171794
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\grid\grid22.png,1,grid,test,0.5152111
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\grid\grid24.png,1,grid,test,0.51680434
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\grid\grid3.png,1,grid,test,0.5163524
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\grid\grid8.png,1,grid,test,0.5132247
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\grid\grid9.png,1,grid,test,0.51496065
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\hfnoise\hfnoise12.png,1,hfnoise,test,0.5166407
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\hfnoise\hfnoise14.png,1,hfnoise,test,0.51748574
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\hfnoise\hfnoise21.png,1,hfnoise,test,0.5144333
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\hfnoise\hfnoise25.png,1,hfnoise,test,0.5138351
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\hfnoise\hfnoise27.png,1,hfnoise,test,0.5154695
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\smooth\smooth0.png,1,smooth,test,0.51327837
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\smooth\smooth20.png,1,smooth,test,0.5123279
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\smooth\smooth21.png,1,smooth,test,0.51555943
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\smooth\smooth24.png,1,smooth,test,0.51590604
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data_synth\fake\smooth\smooth25.png,1,smooth,test,0.5193785

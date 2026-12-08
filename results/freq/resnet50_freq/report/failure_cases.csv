@@ -1,0 +1,9 @@
+path,label,generator,split,score,tag,err
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\progan\0135.png,1,progan,test,0.00668983,holdout-progan,0.99331017
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\progan\0169.png,1,progan,test,0.0074020196,holdout-progan,0.9925979804
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd21\000000000872.png,1,sd21,test,0.012831315,holdout-sd21,0.987168685
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\progan\0091.png,1,progan,test,0.016591903,holdout-progan,0.983408097
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\progan\0248.png,1,progan,test,0.018917384,holdout-progan,0.981082616
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\real\000000019221.jpg,0,real,test,0.9666168,holdout-progan,0.9666168
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\progan\0067.png,1,progan,test,0.038309,holdout-progan,0.961691
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\real\000000019221.jpg,0,real,test,0.95791894,holdout-sd15,0.95791894

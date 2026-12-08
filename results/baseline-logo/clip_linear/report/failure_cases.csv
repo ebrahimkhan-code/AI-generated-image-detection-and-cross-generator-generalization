@@ -1,0 +1,9 @@
+path,label,generator,split,score,tag,err
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd21\000000009448.png,1,sd21,test,0.46660006,holdout-sd21,0.53339994
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd21\000000021879.png,1,sd21,test,0.46927658,holdout-sd15,0.53072342
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd21\000000009448.png,1,sd21,test,0.47032976,holdout-sd15,0.52967024
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd21\000000021879.png,1,sd21,test,0.47081965,holdout-sd21,0.5291803500000001
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd15\000000001296.png,1,sd15,test,0.4730787,holdout-sd15,0.5269212999999999
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd21\000000021879.png,1,sd21,test,0.47447222,holdout-sdxl_turbo,0.52552778
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd15\000000001296.png,1,sd15,test,0.47604874,holdout-sdxl_turbo,0.52395126
+D:\M.Ebrahim Khan(BSCS)\ML Assignment\ai-image-detection\data\fake\sd21\000000002157.png,1,sd21,test,0.47700977,holdout-sd21,0.52299023

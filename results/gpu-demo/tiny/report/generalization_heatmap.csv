@@ -1,0 +1,5 @@
+train_gen,checker,grid,hfnoise,smooth
+checker,0.8,0.64,0.64,0.52
+grid,0.88,0.64,0.6,0.52
+hfnoise,0.88,0.64,0.64,0.52
+smooth,0.88,0.64,0.6,0.52

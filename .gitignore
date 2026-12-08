@@ -1,6 +1,6 @@
-data/
-data_synth/
-results/
+data/.hf/
+data/.torch/
+*.part
 __pycache__/
 *.pyc
 .venv/
